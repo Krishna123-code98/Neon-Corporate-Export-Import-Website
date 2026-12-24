@@ -38,22 +38,5 @@ npm run preview
 16. Global Business Enquiry & Call to Action
 17. Corporate Footer
 
-## Premium UI/UX improvements
-- Refined navy, warm-neutral and copper visual system with consistent spacing, typography and card treatments.
-- More polished hero and enquiry panel, section hierarchy, product tiles, service cards and contact form.
-- Responsive desktop, tablet and mobile layouts.
-- Sticky navigation with active-section state, mobile menu keyboard dismissal and scroll progress.
-- Product catalogue search and category filters.
-- Product and service selections prefill the enquiry form with useful context.
-- FAQ accordion, back-to-top control, skip link, visible focus states and reduced-motion support.
-- SEO description and Open Graph metadata.
-
-## Before publishing
-- Replace `hello@neonglobaltrade.com` with the verified company email in `src/main.jsx`.
-- Replace generic LinkedIn, Instagram and Facebook links with verified company profiles.
-- The enquiry form opens the visitor's email application with a prefilled draft. It does not submit to a server; connect a backend/API to store or deliver enquiries automatically.
-- Product and hero photography is loaded from Unsplash and requires an internet connection.
-- Add certifications, client testimonials, shipment statistics, offices, routes or other company claims only after they are verified.
-
 ## Technology
 React 18, Vite 6, CSS3 and lucide-react. No additional runtime dependencies were added for this edition.
